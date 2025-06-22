@@ -39,16 +39,16 @@
       "sell_stoch_osc": 85
     },
     "protection": {
-      "cooldown_lookback": 4,
+      "cooldown_lookback": 1,
       "low_profit_trade_limit": 4,
-      "max_drawdown_trade_limit": 2,
-      "stop_duration": 19,
-      "trade_limit": 5,
+      "max_drawdown_trade_limit": 4,
+      "stop_duration": 103,
+      "trade_limit": 2,
       "use_low_profit": true,
       "use_max_drawdown_protection": false,
-      "use_stop_protection": true
+      "use_stop_protection": false
     }
   },
   "ft_stratparam_v": 1,
-  "export_time": "2025-06-19 10:44:37.691283+00:00"
+  "export_time": "2025-06-21 21:11:37.302647+00:00"
 }
